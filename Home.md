@@ -1,12 +1,14 @@
 # TASK
 
 Create the web application for income and expense where it has features:
-1. Multiple account, multiple account means that able to add accounts with different currency.
-2. Multiple currency, multiple currency are related with an account also it is containing with the jurnal of it.
-3. Reporting accordingly to Calendar for each of the dates income and/or expense
-4. Each of the notification for goal and budget are sending to an email using SMTP (Gmail)
-5. Each of different current in account can be convert to another account, use the manual convert for exchange.
-6. Every day will receive notification for Daily Summary contain with income and expense or just in table:
+1. Login / Forgot password but no registration.
+2. Multiple role with different functionality
+3. Multiple account, multiple account means that able to add accounts with different currency.
+4. Multiple currency, multiple currency are related with an account also it is containing with the jurnal of it.
+5. Reporting accordingly to Calendar for each of the dates income and/or expense
+6. Each of the notification for goal and budget are sending to an email using SMTP (Gmail)
+7. Each of different current in account can be convert to another account, use the manual convert for exchange.
+8. Every day will receive notification for Daily Summary contain with income and expense or just in table:
 
 | Income | Expense |
 |--------|-----------|
